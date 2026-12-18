@@ -4,7 +4,7 @@
   inputs = {
     shared.url = "git+https://codeberg.org/LanKraft/nix-shared-modules";
     nixpkgs.follows = "shared/nixpkgs";
-    nixvim.url = "github:nix-community/nixvim/nixos-26.05";
+    nixvim.url = "github:nix-community/nixvim/nixos-26.11";
     flake-utils.url = "github:numtide/flake-utils";
   };
 
